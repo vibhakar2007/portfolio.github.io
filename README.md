@@ -34,6 +34,6 @@ This portfolio focuses on:
 ---
 
 ## 🌐 Live Site
-The portfolio is hosted live at **[Vibhakar Portfolio](https://your-github-username.github.io/your-portfolio-repo/)**  
+The portfolio is hosted live at **[Vibhakar Portfolio](https://vibhakar2007.github.io/portfolio.github.io/)**  
 
 ---
